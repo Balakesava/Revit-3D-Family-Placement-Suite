@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Revit 3D Family Placement Suite</Name>
+    <Assembly>RevitFamilyPlacement.dll</Assembly>
+    <AddInId>7F3B2E91-4A1D-4C8E-9E22-104A88B2C510</AddInId>
+    <FullClassName>RevitFamilyPlacement.App</FullClassName>
+    <VendorId>BKPD</VendorId>
+    <VendorDescription>Bala Kesava Pappala - BIM Automation Tools</VendorDescription>
+  </AddIn>
+</RevitAddIns>
